@@ -1,0 +1,14 @@
+ultralytics
+sentence-transformers
+pypdf
+faiss-cpu
+langchain
+langchain-classic
+langchain-community
+langchain-huggingface
+langchain-groq
+scikit-learn
+pandas
+matplotlib
+pyyaml
+streamlit
