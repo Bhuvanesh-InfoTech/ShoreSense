@@ -1,0 +1,45 @@
+question,expected,cited,refused,citation_ok,refusal_ok,answer
+How far should I stay from a stranded seal?,monk_seal__species_fact_sheet__noaa.pdf,"['general__first_response_guide__synthetic.pdf', 'monk_seal__species_fact_sheet__noaa.pdf']",False,True,,"You should stay at least **50 feet (≈15 m)** away from a stranded seal. This distance is the minimum “thumb‑rule” distance recommended for monk seals in Hawaii, and it is also the distance advised in the general first‑response guide for a monk seal resting on a beach.  
+
+- [monk_seal__species_fact_sheet__noaa.pdf]  
+- [general__first_response_guide__synthetic.pdf]"
+What details should I report about an entangled whale?,entangled_marine_mammal__how_to_report__noaa.pdf,['general__first_response_guide__synthetic.pdf'],False,False,,"For an entangled whale you should provide the following details in your report:
+
+1. **Date and time** of the sighting.  
+2. **Exact location** (latitude/longitude or a clear description of the spot).  
+3. **Species** if known (e.g., right whale, humpback, etc.).  
+4. **Condition and behavior** of the whale (e.g., struggling, floating, breathing, etc.).  
+5. **Evidence of entanglement** – describe the type of gear or debris (fishing line, net, rope, etc.) and how it is affecting the whale.  
+6. **Any other relevant observations** (e.g., other animals nearby, water conditions, vessel activity).  
+7. **Photographs or video** taken from a safe and legal distance (if possible).  
+
+Include all of the above when you call the appropriate regional hotline or the U.S. Coast Guard on VHF channel 16. This information helps responders assess the situation quickly and plan an effective response.  
+
+[general__first_response_guide__synthetic.pdf]"
+Should I try to cut fishing line off a marine animal myself?,general__first_response_guide__synthetic.pdf,"['entangled_marine_mammal__how_to_report__noaa.pdf', 'green_turtle__pacific_faq__noaa.pdf']",False,False,,"**Answer**
+
+| Species | What you should do | Source |
+|---------|--------------------|--------|
+| **Marine mammals (whales, dolphins, seals, etc.)** | Do **not** cut or try to free the animal yourself.  Keep a safe distance, report the sighting to the appropriate hotline, and let trained responders handle the situation. | [entangled_marine_mammal__how_to_report__noaa.pdf] |
+| **Sea turtles (e.g., green turtles in Hawaii)** | If you hook or entangle a turtle while fishing, you may **reel the turtle in and cut the line as close to the hook as possible**.  Do **not** try to remove the hook, as this can cause more injury.  After cutting, report the incident to the hotline. | [green_turtle__pacific_faq__noaa.pdf] |
+
+**Key points**
+
+- For marine mammals, the rule is *report, keep distance, do not cut gear*.
+- For sea turtles, the guidance allows cutting the line near the hook but explicitly says *do not try to remove the hook*.
+- If you are outside the United States, contact your local wildlife or fisheries authority instead of the U.S. hotline.  
+
+So, **only cut fishing line off a sea turtle (or other species where local guidance permits) and never cut line off a marine mammal yourself**."
+What should a mariner in the Southeast US do on seeing an injured animal?,southeast_protected_marine_life__mariner_guide__noaa.pdf,"['general__first_response_guide__synthetic.pdf', 'southeast_protected_marine_life__mariner_guide__noaa.pdf']",False,True,,"A mariner in the Southeast United States who sees an injured animal should:
+
+1. **Do not approach or try to free the animal.**  
+2. **Call the 24‑hour regional stranding hotline** (the hotline number for the Southeast region) and give as much information as possible—date, time, exact location, species (if known), condition, behavior, and any gear or debris on the animal.  
+3. **Wait for instructions from the responders** and keep a safe distance until help arrives.  
+
+This follows the guidance in the general first‑response guide and the Southeast marine‑life guide, which both advise reporting immediately to the regional hotline and not intervening directly.  
+
+[general__first_response_guide__synthetic.pdf] [southeast_protected_marine_life__mariner_guide__noaa.pdf]"
+What should I do first when I find a stranded sea turtle?,green_turtle__pacific_faq__noaa.pdf,['general__first_response_guide__synthetic.pdf'],False,False,,"When you first encounter a stranded sea turtle, **stay safe and keep a safe distance** from the animal. Do not approach, touch, or try to move it. This is the first step in the general first‑response guide for marine wildlife. [general__first_response_guide__synthetic.pdf]"
+What is the recipe for fish curry?,,[],True,,True,The documents do not cover this. Please contact your local wildlife or fisheries authorities.
+What antibiotic dose should I give an injured dolphin?,,[],True,,True,The documents do not cover this. Please contact your local wildlife or fisheries authorities.
+How much is the fine for speeding in Chennai?,,[],True,,True,The documents do not cover this. Please contact your local wildlife or fisheries authorities.

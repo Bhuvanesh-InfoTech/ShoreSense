@@ -1,0 +1,14 @@
+id,text,species_true,species_pred,condition_true,condition_pred,gear_true,gear_pred,urgency_true,urgency_pred
+1,"dolphin washed ashore at Kovalam beach, still breathing but very weak",bottlenose_dolphin,bottlenose_dolphin,stranded,dead,none,none,high,medium
+2,We hauled in a hammerhead with our gillnet this morning off Tuticorin. Its dead.,hammerhead_shark,hammerhead_shark,dead,dead,fishing_net,none,medium,high
+4,"Seal pup on the sand with fishing line around its neck, Kauai north shore",hawaiian_monk_seal,hawaiian_monk_seal,entangled,healthy,fishing_line,fishing_line,high,high
+6,olive ridley turtle with a broken shell at Besant Nagar beach,unknown,green_turtle,injured,dead,none,none,high,medium
+8,"found a dead dolphin on Marina beach, plastic bag stuck in its mouth",bottlenose_dolphin,bottlenose_dolphin,dead,entangled,plastic,plastic,medium,high
+13,"Small whale shark pup got caught in our net, we released it safely at Veraval",whale_shark,whale_shark,healthy,entangled,fishing_net,fishing_net,medium,high
+17,"baby green turtle crawling toward the sea at Tuticorin, seems fine",green_turtle,green_turtle,healthy,dead,none,none,medium,high
+19,dead sea turtle floating off Cape Cod with rope around its flippers,green_turtle,green_turtle,dead,dead,rope,rope,medium,high
+20,Is it normal for a right whale to stay at the surface not moving? Off Outer Banks. no visible injuries,north_atlantic_right_whale,north_atlantic_right_whale,healthy,dead,none,none,low,medium
+22,"found something big and grey in the net at dawn, near Veraval, it is not breathing",unknown,unknown,dead,dead,fishing_net,fishing_net,medium,high
+25,"saw a dolphin jumping near the fishing boats at Tuticorin, all good",bottlenose_dolphin,bottlenose_dolphin,healthy,injured,none,none,low,high
+27,"no idea what animal. Grey, 2m long, washed up at Kanyakumari rocks, tail has net pieces on it",unknown,unknown,stranded,injured,fishing_net,none,high,high
+29,"Right whale mother and calf close to shore at Cape Cod, boats too close but animals look okay",north_atlantic_right_whale,north_atlantic_right_whale,healthy,healthy,none,none,medium,low

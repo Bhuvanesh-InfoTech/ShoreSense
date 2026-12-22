@@ -1,0 +1,5 @@
+target,accuracy,macro_f1
+species,1.0,1.0
+condition,1.0,1.0
+gear,1.0,1.0
+urgency,0.9733333333333334,0.9760184627734296
